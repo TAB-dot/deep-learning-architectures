@@ -1,0 +1,14 @@
+Each model performed best on the type of data it was designed to handle, but the CNN was the most effective overall. 
+CNNs are especially strong for image classification because they preserve spatial information and learn visual patterns such as edges, textures, and shapes. 
+This made the CNN more suitable for the CIFAR-10 dataset, which contains complex color images. In comparison, the MLP performed well on MNIST because the handwritten digit images are simpler and can still be classified effectively after flattening the pixels. 
+However, MLPs do not capture spatial relationships as well as CNNs. The RNN model performed well for text sentiment classification because it is designed to process sequential data and learn context from word order.
+
+One of the main challenges I faced was that each architecture required different preprocessing steps. 
+For example, the MLP required flattened image vectors, the CNN required image tensors, and the RNN required padded text sequences. 
+Another challenge was tuning the models to avoid overfitting while still achieving good accuracy. 
+Training time and selecting parameters such as batch size, number of epochs, and layer size also required experimentation.
+
+In real-world applications, MLPs can be used for structured data tasks such as credit scoring or medical risk prediction. 
+CNNs are widely used in image recognition, medical imaging, and self-driving systems. 
+RNNs and LSTMs are useful for text classification, sentiment analysis, speech recognition, and language modeling. 
+This assignment helped show that different deep learning architectures are effective for different kinds of problems rather than one model being best for everything.
